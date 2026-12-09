@@ -16,7 +16,7 @@ The projects focus on low-level peripheral configuration, direct register manipu
 | 6 | Timer Interrupt LED | Periodic LED blinking using TIM3 update interrupts and NVIC configuration. |
 | 7 | Clock Output (MCO) | Configuring the Microcontroller Clock Output to expose SYSCLK on a GPIO pin (can be measured with an oscilloscope or logic analyzer). |
 | 8 | Four-Digit Seven-Segment Display | Multiplexing a four-digit common-cathode display using GPIO and timer interrupts. |
-| 9 | Timer-Based Execution Time Measurement | Measuring the execution time of repeated arithmetic operations using TIM6 and displaying the result. |
+| 9 | Timer-Based Execution Time Measurement | Measuring the execution time of repeated arithmetic operations using TIM6 and displaying the result on a seven-segment display. |
 | 10 | ADC and Potentiometer | Reading an analog voltage using ADC1 and displaying the digital conversion result on a seven-segment display. |
 
 ## Technical Skills
